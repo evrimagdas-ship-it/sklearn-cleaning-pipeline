@@ -1,0 +1,21 @@
+{
+  "rows": 1309,
+  "columns": 14,
+  "total_missing_cells": 3855,
+  "missing_ratio_pct": {
+    "pclass": 0.0,
+    "survived": 0.0,
+    "name": 0.0,
+    "sex": 0.0,
+    "age": 20.09,
+    "sibsp": 0.0,
+    "parch": 0.0,
+    "ticket": 0.0,
+    "fare": 0.08,
+    "cabin": 77.46,
+    "embarked": 0.15,
+    "boat": 62.87,
+    "body": 90.76,
+    "home.dest": 43.09
+  }
+}
